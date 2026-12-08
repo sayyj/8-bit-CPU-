@@ -13,4 +13,8 @@ A simple 8-bit CPU designed in Verilog and verified with testbenches.
 Each module has its own testbench (`*_tb.v`), and `cpu_tb.v` tests the whole CPU.
 
 ## How to run
+
+    iverilog -o cpu_sim cpu.v pc.v inst_reg.v accumulator.v mem.v cpu_tb.v
+    vvp cpu_sim
+
 The simulation writes `dump.vcd`, which you can open in GTKWave to see the waveforms.
