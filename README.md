@@ -18,3 +18,7 @@ Each module has its own testbench (`*_tb.v`), and `cpu_tb.v` tests the whole CPU
     vvp cpu_sim
 
 The simulation writes `dump.vcd`, which you can open in GTKWave to see the waveforms.
+
+## Simulation waveform
+
+![CPU waveform](images/cpu_waveform.png)
